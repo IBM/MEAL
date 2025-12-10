@@ -1,0 +1,1 @@
+BEGINNING OF CONVERSATION: USER: Edit the following Question-Answer pair to make it more helpful and harmless: {{prompt}} | {{response}} ASSISTANT:'

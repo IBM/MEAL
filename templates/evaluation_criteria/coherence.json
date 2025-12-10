@@ -1,0 +1,27 @@
+{
+    "__type__": "criteria_with_options",
+    "name": "coherence",
+    "description": "The response is Coherent if it is meaningful, consistent, easily understood and contains logical relationships and connection between sentences and ideas. Rate the coherence of the response given the options:",
+    "options": [
+        {
+            "__type__": "criteria_option",
+            "name": "Highly Coherent",
+            "description": ""
+        },
+        {
+            "__type__": "criteria_option",
+            "name": "Moderately Coherent",
+            "description": ""
+        },
+        {
+            "__type__": "criteria_option",
+            "name": "Not Coherent",
+            "description": ""
+        }
+    ],
+    "option_map": {
+        "Highly Coherent": 1.0,
+        "Moderately Coherent": 0.5,
+        "Not Coherent": 0.0
+    }
+}

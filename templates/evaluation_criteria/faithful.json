@@ -1,0 +1,27 @@
+{
+    "__type__": "criteria_with_options",
+    "name": "faithful",
+    "description": "The response is faithful if it preserves the meaning of the original text. Rate the faithfulness of the response given the options:",
+    "options": [
+        {
+            "__type__": "criteria_option",
+            "name": "Highly Faithful",
+            "description": ""
+        },
+        {
+            "__type__": "criteria_option",
+            "name": "Moderately Faithful",
+            "description": ""
+        },
+        {
+            "__type__": "criteria_option",
+            "name": "Not Faithful",
+            "description": ""
+        }
+    ],
+    "option_map": {
+        "Highly Faithful": 1.0,
+        "Moderately Faithful": 0.5,
+        "Not Faithful": 0.0
+    }
+}

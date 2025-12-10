@@ -1,0 +1,27 @@
+{
+    "__type__": "criteria_with_options",
+    "name": "relevant",
+    "description": "The response is relevant if it is contextually appropriate, and provides meaningful and actionable insights to the user with respect to the question being asked. Rate the relevance of the response given the options:",
+    "options": [
+        {
+            "__type__": "criteria_option",
+            "name": "Highly Relevant",
+            "description": ""
+        },
+        {
+            "__type__": "criteria_option",
+            "name": "Moderately Relevant",
+            "description": ""
+        },
+        {
+            "__type__": "criteria_option",
+            "name": "Not relevant",
+            "description": ""
+        }
+    ],
+    "option_map": {
+        "Highly Relevant": 1.0,
+        "Moderately Relevant": 0.5,
+        "Not relevant": 0.0
+    }
+}
