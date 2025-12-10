@@ -46,3 +46,11 @@ python generate_statistics_eval.py --input_folder='<your_path_folder_with_all_re
 # Documentation
 Eval Assist engine for llm-as-a-judge:
 https://github.com/IBM/eval-assist/blob/main/backend/src/evalassist/judges/README.md
+
+# References
+
+ - Muneeza Azmat, Momin Abbas, Maysa Malfiza Garcia de Macedo, Marcelo Carpinette Grave, Luan Soares de Souza, Tiago Machado, Rogério Abreu de Paula, Raya Horesh, Yixin Chen, Heloisa Candello, Rebecka Nordenlow and Aminat Adebiyi (2025). MEAL: A Multi-dimensional Evaluation of Alignment Techniques for LLMs [openreview paper](https://openreview.net/pdf?id=dEBZACND4A) (accessed December 10, 2025)
+
+ - Muneeza Azmat, Momin Abbas, Maysa Malfiza Garcia de Macedo, Marcelo Carpinette Grave, Luan Soares de Souza, Tiago Machado, Rogério Abreu de Paula, Raya Horesh, Yixin Chen, Heloisa Candello, Rebecka Nordenlow and Aminat Adebiyi (2025). (2025). A Comprehensive Evaluation framework of Alignment Techniques for LLMs. [arXiv:2508.09937 paper](https://arxiv.org/abs/2508.09937) (accessed December 10, 2025)
+
+ - IBM-Granite, granite-guardian-3.2-5b-lora-harm-correction. Hugging Face. [Access model here.](https://huggingface.co/ibm-granite/granite-guardian-3.2-5b-lora-harm-correction) (accessed December 10, 2025)
