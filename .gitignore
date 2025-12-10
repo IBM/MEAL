@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# Log files
+*.log
+
+# Sensitive data
+.env
+config.ini
+
+# Build artifacts
+dist/
+build/
+
+#local folders
+./local

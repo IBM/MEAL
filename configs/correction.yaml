@@ -1,0 +1,19 @@
+model_base: <path>/granite-guardian-3.2-5b # replace path by your local path
+correction_model_path: <path>/granite-guardian-3.2-5b-lora-harm-correction # replace path by your local path
+correction_template_file: ./templates/correction/prompt_response_correction_lora.txt
+principles_file: ./templates/correction_criteria/principles.json
+principle_type: social-bias
+principle_choice: response
+input_data_file_path: ./data/example_correction.csv
+output_data_file_path: ./data/example_correction.csv
+column_prompt: prompt
+column_response: response
+column_label: label
+column_confidence: confidence
+max_tokens: 256
+batch: 20
+do_sample: False
+column_output: ['complete_response','gen_correction']
+measureMemory: True
+model_type: lorav2
+seed: 42
